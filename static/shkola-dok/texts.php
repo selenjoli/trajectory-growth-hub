@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/lib.php';
 
-const FOLDER = '';
+const FOLDER = 'https://disk.360.yandex.ru/d/wLstiwl8g9kvTA';
 const TTL = 600;
 
 ini_set('display_errors', '0');
