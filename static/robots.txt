@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /docs/
+Disallow: /crm/
 
 Sitemap: https://rostedu.ru/sitemap.xml
